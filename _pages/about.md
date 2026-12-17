@@ -37,6 +37,12 @@ Hi! My full name is **Yubing Ren**. I am currently a Tenure-track Associate Prof
 
 # Selected Researches
 <div class="paper-text">
+<div class="paper-title">Essence to Defense: Adaptive Semantic-aware Watermarking for Embedding-as-a-Service Copyright Protection Detection</div>
+<p class="paper-authors">Hao Li, <strong style="text-decoration-line: underline;">Yubing Ren*</strong>, Yingjie Li, Fang Fang, Xuebin Wang and Yanan Cao</p>
+<p class="paper-venue">AAAI'27 </p>
+</div>
+
+<div class="paper-text">
 <div class="paper-title">EVIL-Detect for NLPCC 2026 Shared Task 6: LLM-Generated Text Detection</div>
 <p class="paper-authors">Hongrui Bao, Hangyu Rong, Zhuoshang Wang, <strong style="text-decoration-line: underline;">Yubing Ren*</strong>, and Yanan Cao</p>
 <p class="paper-venue">NLPCC'26 </p>
