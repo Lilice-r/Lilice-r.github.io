@@ -37,6 +37,12 @@ Hi! My full name is **Yubing Ren**. I am currently a Tenure-track Associate Prof
 
 # Selected Researches
 <div class="paper-text">
+<div class="paper-title">WorldCup Sampling for Multi-bit LLM Watermarking</div>
+<p class="paper-authors">Yidan Wang, <strong style="text-decoration-line: underline;">Yubing Ren*</strong>, Yanan Cao* and Li Guo</p>
+<p class="paper-venue">AAAI'27 </p>
+</div>
+
+<div class="paper-text">
 <div class="paper-title">Essence to Defense: Adaptive Semantic-aware Watermarking for Embedding-as-a-Service Copyright Protection Detection</div>
 <p class="paper-authors">Hao Li, <strong style="text-decoration-line: underline;">Yubing Ren*</strong>, Yingjie Li, Fang Fang, Xuebin Wang and Yanan Cao</p>
 <p class="paper-venue">AAAI'27 </p>
@@ -50,13 +56,13 @@ Hi! My full name is **Yubing Ren**. I am currently a Tenure-track Associate Prof
 
 <div class="paper-text">
 <div class="paper-title">Towards Reliable Marking and Verification of AI-Generated Text via Geometry-aware Sentence-level Watermarking</div>
-<p class="paper-authors"><strong style="text-decoration-line: underline;">Yubing Ren</strong>, Ping Guo, Yanan Cao</p>
+<p class="paper-authors"><strong style="text-decoration-line: underline;">Yubing Ren</strong>, Ping Guo, Yanan Cao*</p>
 <p class="paper-venue">ICML'26 </p>
 </div>
 
 <div class="paper-text">
 <div class="paper-title">Exons-Detect: Identifying and Amplifying Exonic Tokens via Hidden-State Discrepancy for Robust AI-Generated Text Detection</div>
-<p class="paper-authors">Xiaowei Zhu, <strong style="text-decoration-line: underline;">Yubing Ren*</strong>, Fang Fang, Shi Wang, Yanan Cao, Li Guo</p>
+<p class="paper-authors">Xiaowei Zhu, <strong style="text-decoration-line: underline;">Yubing Ren*</strong>, Fang Fang, Shi Wang, Yanan Cao*, Li Guo</p>
 <p class="paper-venue">ACL'26 (main)</p>
 </div>
 
@@ -68,7 +74,7 @@ Hi! My full name is **Yubing Ren**. I am currently a Tenure-track Associate Prof
 
 <div class="paper-text">
 <div class="paper-title">DualGuard: Dual-stream Large Language Model Watermarking Defense against Paraphrase and Spoofing Attack</div>
-<p class="paper-authors">Hao Li, <strong style="text-decoration-line: underline;">Yubing Ren</strong>, Yanan Cao, Yingjie Li, Fang Fang, Shi Wang, Li Guo</p>
+<p class="paper-authors">Hao Li, <strong style="text-decoration-line: underline;">Yubing Ren</strong>, Yanan Cao*, Yingjie Li, Fang Fang, Shi Wang, Li Guo</p>
 <p class="paper-venue">ACL'26 (findings)</p>
 </div>
 
