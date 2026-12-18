@@ -39,7 +39,7 @@ Hi! My full name is **Yubing Ren**. I am currently a Tenure-track Associate Prof
 <div class="paper-text">
 <div class="paper-title">WorldCup Sampling for Multi-bit LLM Watermarking</div>
 <p class="paper-authors">Yidan Wang, <strong style="text-decoration-line: underline;">Yubing Ren*</strong>, Yanan Cao* and Li Guo</p>
-<p class="paper-venue">AAAI'27 </p>
+<p class="paper-venue">ICLR'27 </p>
 </div>
 
 <div class="paper-text">
